@@ -1,13 +1,20 @@
-# Responsive Plants Website 🎍 
-## [Watch it on youtube](https://youtu.be/lpzExNZDizI)
-### Responsive Plants Website 🎍
+# Plantex
 
-- Responsive Plants Website Using HTML, CSS and JavaScript.
-- Contains animations when scrolling.
-- Includes a dark and light mode.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+A plant shop with a basket, a two-question plant finder and a plant that grows as you scroll. It works on phones and computers.
 
-Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/c/Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![plants website](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Started from [responsive-plants-website](https://github.com/bedimcode/responsive-plants-website) by Bedimcode. The page, styles and scripts were rewritten; the images come from the original.
